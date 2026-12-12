@@ -1395,6 +1395,18 @@ header .logo a {
 	left: 0;
 	bottom: 0;
 }
+#resume .timeline-content ul {
+	list-style: disc;
+	margin: 0 0 3rem 2rem;
+	padding: 0;
+}
+#resume .timeline-content li {
+	display: list-item;
+	line-height: 3rem;
+	color: #6e6e6e;
+	padding-left: .4rem;
+	margin-bottom: .6rem;
+}
 
 /**
  * responsive:
